@@ -1,0 +1,27 @@
+{
+  "ValidData": {
+    "username": "standard_user",
+    "password": "secret_sauce",
+    "run": "true"
+  },
+  "LockedOutData": {
+    "username": "locked_out_user",
+    "password": "secret_sauce",
+    "run": "true"
+  },
+  "ProblemData": {
+    "username": "problem_user",
+    "password": "secret_sauce",
+    "run": "false"
+  },
+  "PerformanceData": {
+    "username": "performance_glitch_user",
+    "password": "secret_sauce",
+    "run": "false"
+  },
+  "InvalidData": {
+    "username": "invalid_user",
+    "password": "invalid_password",
+    "run": "true"
+  }
+}
